@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0B132B;
+  --color-brand-turquoise: #5BC0BE;
+  --color-brand-gray: #E5E7EB;
+  --color-brand-white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-navy text-brand-white antialiased overflow-x-hidden;
+  }
+}
